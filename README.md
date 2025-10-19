@@ -40,7 +40,7 @@ Every line of code and formula is explained in depth — so even if this is your
 
 Click the badge below to run the notebook directly in your browser:
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://github.com/AmitKumarKGP/linear-regression-ml/blob/main/Linear_Regression.ipynb)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://github.com/github/AmitKumarKGP/linear-regression-ml/blob/main/Linear_Regression.ipynb)
 
 ---
 
