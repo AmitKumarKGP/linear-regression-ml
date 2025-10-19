@@ -70,7 +70,7 @@ That’s it! No configuration files or extra setup needed — everything is self
 
 
 
-# Why This Project?
+**Why This Project?**
 
 Linear Regression might look simple — but it’s the foundation of nearly every modern ML model.
 
@@ -80,17 +80,17 @@ when we predict someone’s height from their age, or estimate house prices from
 This project helps you translate that intuition into mathematical learning — the same principle used in deep neural networks, just at a smaller scale.
 
 
-# Connect With Me
+**Connect With Me**
 
 If you’re learning Machine Learning, building your first projects, or just curious about where to start —
-<b>DM me on <a href="https://www.instagram.com/learn_ml_ai_/" target="_blank">Instagram</a></b>  
-or reach out on <b><a href="https://www.linkedin.com/in/amit-kumar-iitkgp/" target="_blank">LinkedIn</a></b>.
+<b>DM me on <a href="https://www.instagram.com/learn_ml_ai_/" target="_blank">Instagram</a></b> or <b><a href="https://www.linkedin.com/in/amit-kumar-iitkgp/" target="_blank">reach out on LinkedIn</a></b> — let’s talk ML 🚀
+
 
 I’m offering free ML consultancy and helping beginners structure their learning paths, projects, and portfolios.
 
 Let’s make Machine Learning simple and accessible — together
 
 
-# Keywords
+**Keywords**
 
 Machine Learning · Linear Regression · Python · NumPy · Scikit-Learn · Data Science · Beginner Friendly
